@@ -1,0 +1,16 @@
+apiVersion: 1
+datasources:
+  - name: Postgres
+    uid: pg
+    type: postgres
+    access: proxy
+    url: postgres:5432
+    user: anomaly
+    isDefault: true
+    jsonData:
+      database: anomaly
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+    secureJsonData:
+      password: anomaly

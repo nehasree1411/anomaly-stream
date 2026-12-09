@@ -1,0 +1,5 @@
+-r requirements.txt
+pyspark==3.5.3        # only needed to run the Spark test / job outside Docker (also needs Java 11/17)
+matplotlib>=3.7
+ipykernel>=6.25
+jupyter>=1.0
